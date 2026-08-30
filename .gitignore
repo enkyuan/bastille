@@ -1,0 +1,12 @@
+build/
+microvisor
+microvisor-tests
+*.o
+*.d
+.DS_Store
+assets/Image
+assets/*.ext4
+assets/*.dtb
+assets/*.dts
+
+
